@@ -19,6 +19,9 @@ The honey pot approach is what you would think it is. You find something that yo
 * ProcMon(process Monitor)
 * Process Explorer
   Bullseye can be used to find where a targeted process is 
+Verified signer columns
+and options>verify all image signatures
+Check for unverified
 * Underlie utility  
 
 ###Links
