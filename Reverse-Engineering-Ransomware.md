@@ -24,6 +24,29 @@ and options>verify all image signatures
 Check for unverified
 * Underlie utility  
 
+###Misc
+Look for suspicious urls  
+search strings for Packers such as UPX0 UPX1( most common packers) or  
+unsigned or verified signatures  
+
+####The following techniques can be used to detect if a sample is running inside a VM.
+
+Timing Based.
+Artifacts based.
+Timing based detection
+
+“The Time Stamp Counter (TSC) is a 64-bit register present on all x86 processors since the Pentium. It counts the number of cycles since reset”. (Wikipedia)
+
+If the code is being emulated then, there will be change in the time stamp between.
+
+The Result in stored in EDX:EAX format
+
+Now the time difference in a real host machine would be usually less than 100, but if the code is emulated the difference will be huge.  
+(http://resources.infosecinstitute.com/anti-debugging-and-anti-vm-techniques-and-anti-emulation/)
+(https://www.fireeye.com/blog/threat-research/2011/01/the-dead-giveaways-of-vm-aware-malware.html)
+(http://www.antiy.net/p/anti-virtual-machine-and-anti-sandbox-in-malware/)
+(https://blog.malwarebytes.org/tag/anti-vm/)
+
 ###Links
 https://zeltser.com/reverse-engineering-malware-methodology/  
  
