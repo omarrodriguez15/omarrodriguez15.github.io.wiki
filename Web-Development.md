@@ -10,3 +10,7 @@ Node has many 'modules' you can download and use with the command $> npm install
 ###(MongoDB or MySql, Express.js, Angular.js, Node.js)  
 MEAN is a full stack that uses MogoDB or MySql as a database and I believe ORM(object relational mapping). Express.js is used as the javascript framework. Angular.js is used for the client side or frontend along with someother framework or tools such as bootstrap or Yoeman.
 
+#Ruby on Rails  
+####TODO add more info
+A great ruby web development framework very popular. For my current project not going to research this too much because it might be a little too slow for what I am trying to do. I have found that for real time applications ruby on rails would work but isn't a top choice.
+
