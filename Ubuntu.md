@@ -2,3 +2,18 @@
 Many people either dual boot their machines with Ubuntu or use a Virtual machine. I choose to use a virtual machine so that I can still use windows without having to restart the computer. Also taking snapshots of different states of the ubuntu image is very useful. Ubuntu is opensource and free to download and install.
 
 There are many options for virtual machines such as VmWare Virtual box etc. I choose to use virtual box because the free version has more features that are useful than the free version of VmWare.
+
+##MEAN Ubuntu Set-up  
+
+####Install Node.js  
+sudo apt-get install nodejs  
+####Package manager for node.js  
+sudo apt-get install nodejs  
+####Install MongoDB  
+sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10  
+  
+echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list  
+  
+sudo apt-get update
+  
+sudo apt-get install -y mongodb-org
