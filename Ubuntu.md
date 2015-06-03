@@ -12,15 +12,6 @@ sudo apt-get install nodejs
 
 ####Instal MySql  
 npm install -g node-mysql
-  
-####Install MongoDB  
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10  
-  
-echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list  
-  
-sudo apt-get update
-  
-sudo apt-get install -y mongodb-org
 
 ####Install Grunt  
 sudo npm install -g grunt-cli
@@ -30,5 +21,15 @@ Grunt is a automation tool it runs mundane task.
 ####Install bower  
 sudo npm install -g bower
 Bower is a package manager, it facilitates the use of packages in your tools and workflow...
+
+####Ignore This bottom part for now
+    Install MongoDB  
+    sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10  
+  
+    echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list  
+  
+    sudo apt-get update
+  
+    sudo apt-get install -y mongodb-org
 
 
