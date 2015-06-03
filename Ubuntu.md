@@ -20,8 +20,11 @@ Grunt is a automation tool it runs mundane task.
 
 ####Install bower  
 sudo npm install -g bower
-Bower is a package manager, it facilitates the use of packages in your tools and workflow...
-
+Bower is a package manager, it facilitates the use of packages in your tools and workflow...  
+  
+  
+  
+  
 ####Ignore This bottom part for now
     Install MongoDB  
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10  
