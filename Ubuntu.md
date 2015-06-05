@@ -6,34 +6,41 @@ There are many options for virtual machines such as VmWare Virtual box etc. I ch
 ##MEAN Ubuntu Set-up  
 
 ####Install Node.js  
-sudo apt-get install nodejs  
+
+    sudo apt-get install nodejs  
 ####Package manager for node.js  
-sudo apt-get install nodejs
+
+    sudo apt-get install nodejs
 
 ####Instal MySql  
-npm install -g node-mysql
+
+    npm install -g node-mysql
 
 ####Install Grunt  
-sudo npm install -g grunt-cli
+
+    sudo npm install -g grunt-cli
   
 Grunt is a automation tool it runs mundane task.
 
 ####Install bower  
-sudo npm install -g bower
+
+    sudo npm install -g bower
 Bower is a package manager, it facilitates the use of packages in your tools and workflow...  
   
 ####Install Sequalize  
-$ npm install --save sequelize
 
-# And one of the following:
-$ npm install --save pg pg-hstore
-$ npm install --save mysql // For both mysql and mariadb dialects
-$ npm install --save sqlite3
-$ npm install --save tedious // MSSQL
+    $ npm install --save sequelize
+
+    # And one of the following:
+    $ npm install --save pg pg-hstore
+    $ npm install --save mysql // For both mysql and mariadb dialects
+    $ npm install --save sqlite3
+    $ npm install --save tedious // MSSQL
 
 
 ####Other  
-In project directory 
+In project directory  
+    
     npm init
     
   
