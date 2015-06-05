@@ -22,7 +22,20 @@ Grunt is a automation tool it runs mundane task.
 sudo npm install -g bower
 Bower is a package manager, it facilitates the use of packages in your tools and workflow...  
   
-  
+####Install Sequalize  
+$ npm install --save sequelize
+
+# And one of the following:
+$ npm install --save pg pg-hstore
+$ npm install --save mysql // For both mysql and mariadb dialects
+$ npm install --save sqlite3
+$ npm install --save tedious // MSSQL
+
+
+####Other  
+In project directory 
+    npm init
+    
   
   
 ####Ignore This bottom part for now
