@@ -10,11 +10,11 @@ There are many options for virtual machines such as VmWare Virtual box etc. I ch
     sudo apt-get install nodejs  
 ####Package manager for node.js  
 
-    sudo apt-get install nodejs
+    sudo apt-get install npm
 
 ####Instal MySql  
 
-    npm install -g node-mysql
+    sudo npm install -g node-mysql
 
 ####Install Grunt  
 
