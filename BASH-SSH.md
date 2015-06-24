@@ -1,0 +1,39 @@
+##SSH
+
+####SSH to TAMU server
+This is on a mac or bash shell, on windows a alternate option would be used like putty
+
+    ssh -l $(username) $(servername)
+
+####SSH more general
+
+    ssh -i pemFileHEre.pem ubuntu@serverConnectioHEre
+
+####This copies a file from one computer using a secure connection in this example it is even more secure default because it is being authenticated with the PEM file 
+
+    scp -i pemFileOptional.pem fileORDirBeingSentHere ubuntu@serverNameHere:~/(destinationhere)
+
+
+####Simple Bash Cmd's
+$(xxx) will denote a variable where xxx is a small description of what the variable should represent  
+All of these commands have optional flags that can be used to get more out of each command for more detailed information on these and all other commands on either bash shell or many other shells visit [this cool and Useful website](http://ss64.com/) 
+
+    or man $(commandName)
+
+Change directory
+
+    cd $(target)
+
+List directory
+
+    ls 
+
+Move file or rename file
+
+    mv $(srcFile) $(targetFolder) 
+    or
+    mv $(originalFile) $(renamedFile)
+
+Make a new directory(folder)
+
+    mkdir $(directoryName)
