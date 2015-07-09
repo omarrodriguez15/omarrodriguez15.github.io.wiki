@@ -1,3 +1,12 @@
+##Bash Scripts
+Create a text file with some commands in it. I usually add a .sh extension but it is not necessary it can be .txt or no extension at all.
+Set proper permissions
+
+    >chmod 755 scriptName
+Run the script
+
+    >./scriptName
+
 ##SSH
 
 ####SSH to TAMU server
