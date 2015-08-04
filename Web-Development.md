@@ -5,6 +5,9 @@ I will try to document learning Web development on this page and will eventually
 My understanding of node.js so far in a nutshell is javascript that can run server side. It is a platform not a framework, it has access to files, sockets, databases etc. This platform is used if you want to use javascript for your full stack in web development.  
 
 Node has many 'modules' you can download and use with the command $> npm install  [module name]  
+#Pusher
+pusher is a library to present real time data with angular.  
+  
 
 #MEAN Stack
 ###(MongoDB or MySql, Express.js, Angular.js, Node.js)  
