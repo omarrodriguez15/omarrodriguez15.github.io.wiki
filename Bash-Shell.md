@@ -37,7 +37,7 @@ I had some issues here initially with the password for the user not being accept
     cd ~/etc/ssh/
     vim ssh_config
 
-Now edit the PasswordAuthentication yes to PasswordAuthentication no this is just to get ssh working. Eventually a encryption key file should be generated.
+Now edit the ' PasswordAuthentication yes ' to ' PasswordAuthentication no ' this is just to get ssh working. Eventually a encryption key file should be generated.
 
 ####Simple Bash Cmd's
 $(xxx) will denote a variable where xxx is a small description of what the variable should represent  
