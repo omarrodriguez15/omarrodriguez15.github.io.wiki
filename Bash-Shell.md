@@ -22,6 +22,22 @@ This is on a mac or bash shell, on windows a alternate option would be used like
 
     scp -i pemFileOptional.pem fileORDirBeingSentHere ubuntu@serverNameHere:~/(destinationhere)
 
+####SSH UBUNTU
+
+    sudo apt-get update
+    sudo apt-get install ssh
+    ifconfig //look for inet address
+
+#####From remote shell with ssh already installed
+
+    ssh <username>@<server address>
+
+#####I had some issues here initially with the password for the user not being accepted.
+
+    cd ~/etc/ssh/
+    vim ssh_config
+
+#####Now edit the PasswordAuthentication yes to PasswordAuthentication no this is just to get ssh working. Eventually a encryption key file should be generated.
 
 ####Simple Bash Cmd's
 $(xxx) will denote a variable where xxx is a small description of what the variable should represent  
