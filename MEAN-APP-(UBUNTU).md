@@ -12,12 +12,16 @@ There are many options for virtual machines such as VmWare Virtual box etc. I ch
 
     sudo apt-get install npm
 
-#####NPM was having difficulty accessing npm regisrty with the following error
+#######NPM was having difficulty accessing npm regisrty with the following error
 ```html
     npm http GET https://registry.npmjs.org/npm
     
     npm ERR! Error: failed to fetch from registry: npm
 ```
+run the following cmd
+
+    npm config set strict-ssl false
+    
 
 ####Install Grunt  
 
