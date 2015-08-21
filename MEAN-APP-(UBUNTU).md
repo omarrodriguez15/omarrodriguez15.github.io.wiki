@@ -12,6 +12,11 @@ There are many options for virtual machines such as VmWare Virtual box etc. I ch
 
     sudo apt-get install npm
 
+#####NPM was having difficulty accessing npm regisrty with the following error
+```html
+   // code for coloring
+<a>this</a>
+```
 ####Instal MySql  
 
     sudo npm install -g node-mysql
