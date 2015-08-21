@@ -14,12 +14,10 @@ There are many options for virtual machines such as VmWare Virtual box etc. I ch
 
 #####NPM was having difficulty accessing npm regisrty with the following error
 ```html
-   // code for coloring
-<a>this</a>
+    npm http GET https://registry.npmjs.org/npm
+    
+    npm ERR! Error: failed to fetch from registry: npm
 ```
-####Instal MySql  
-
-    sudo npm install -g node-mysql
 
 ####Install Grunt  
 
@@ -51,7 +49,7 @@ In project directory
   
   
 ####Ignore This bottom part for now
-    Install MongoDB  
+Install MongoDB  
     sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 7F0CEB10  
   
     echo "deb http://repo.mongodb.org/apt/ubuntu "$(lsb_release -sc)"/mongodb-org/3.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.0.list  
@@ -59,5 +57,11 @@ In project directory
     sudo apt-get update
   
     sudo apt-get install -y mongodb-org
+
+  
+####Instal MySql  
+
+    sudo npm install -g node-mysql
+
 
 
