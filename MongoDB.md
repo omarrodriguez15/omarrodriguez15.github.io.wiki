@@ -25,3 +25,22 @@ Show all the collections or tables within a database first you must be using the
 Display the data in a collection(pretty() is tacked on to give a pretty JSON formatting to the output if you just use find() w/o pretty it won't look too pretty :D)
 
     db.$(collectionName).find().pretty()
+
+
+
+#####Notes
+To get mongodb running run mongod. This will start the mongo daemon which is basically the background service for mongodb. To start the mongo CLI(Command Line Interface) run mongo command.
+
+Show Databases
+    show dbs
+Switch to a specific database  
+
+    use <databaseName>
+Show the collections in a database  
+
+    show collections
+Show all documents in a collection  
+
+    db.collectionName.find()
+    or
+    db.collectionName.find().pretty()
