@@ -62,3 +62,8 @@ Move file or rename file
 Make a new directory(folder)
 
     mkdir $(directoryName)
+
+###On Mac  
+This will start a simple webserver from any directory specify the port and your up and running. The command is case sensitive!
+
+    python -m SimpleHTTPServer 8000
