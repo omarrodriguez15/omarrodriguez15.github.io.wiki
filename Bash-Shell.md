@@ -7,6 +7,40 @@ Run the script
 
     >./scriptName
 
+##Simple Bash Cmd's
+$(xxx) will denote a variable where xxx is a small description of what the variable should represent  
+All of these commands have optional flags that can be used to get more out of each command for more detailed information on these and all other commands on either bash shell or many other shells visit [this cool and Useful website](http://ss64.com/) 
+
+    or man $(commandName)
+
+Change directory
+
+    cd $(target)
+
+List directory
+
+    ls 
+
+Move file or rename file
+
+    mv $(srcFile) $(targetFolder) 
+    or
+    mv $(originalFile) $(renamedFile)
+
+Make a new directory(folder)
+
+    mkdir $(directoryName)
+
+###Grep
+Get regular Expression, a regular expression line processor. Simply, it process a file or files using regular expressions you feed it.
+The following will find every exact instance of 'test' in the test.txt file. This is a case sensitive command by default.
+
+    grep 'test' test.txt
+
+Here the '-i' flag turns case sensitivity off, so every instance of test is found regardless of the case of any letter.  
+
+    grep -i 'test' test.txt
+
 ##SSH
 
 ####SSH to TAMU server
@@ -38,30 +72,6 @@ I had some issues here initially with the password for the user not being accept
     vim ssh_config
 
 Now edit the ' PasswordAuthentication yes ' to ' PasswordAuthentication no ' this is just to get ssh working. Eventually a encryption key file should be generated.
-
-####Simple Bash Cmd's
-$(xxx) will denote a variable where xxx is a small description of what the variable should represent  
-All of these commands have optional flags that can be used to get more out of each command for more detailed information on these and all other commands on either bash shell or many other shells visit [this cool and Useful website](http://ss64.com/) 
-
-    or man $(commandName)
-
-Change directory
-
-    cd $(target)
-
-List directory
-
-    ls 
-
-Move file or rename file
-
-    mv $(srcFile) $(targetFolder) 
-    or
-    mv $(originalFile) $(renamedFile)
-
-Make a new directory(folder)
-
-    mkdir $(directoryName)
 
 ###On Mac  
 This will start a simple webserver from any directory specify the port and your up and running. The command is case sensitive!
