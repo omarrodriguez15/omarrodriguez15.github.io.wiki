@@ -10,6 +10,17 @@ Mongodb is a NoSQL Database it is not relational and has different terminology c
     Table Join   ==    Embedded Documents
     Primary Key  ==    ~Primary Key  
 
+######Mognod
+Make sure the mongo daemon is running in the background. To check run mongo,
+if you don't get an error and you go into the CLI the daemon is running.
+Run exit to get out. However if you get an error run
+
+    sudo mongod
+
+ Once it is running you need to either close terminal or open a new terminal
+ window. DO NOT STOP THE MONGOD PROCESS. When you close the terminal window
+ the mongo daemon should continue to run in the background.
+
 Show all the databases that exist
 
     show dbs
