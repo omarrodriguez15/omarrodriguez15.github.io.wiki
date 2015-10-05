@@ -77,3 +77,13 @@ Now edit the ' PasswordAuthentication yes ' to ' PasswordAuthentication no ' thi
 This will start a simple webserver from any directory specify the port and your up and running. The command is case sensitive!
 
     python -m SimpleHTTPServer 8000
+
+
+##Command Explanations
+The following is a command that is used to find if the mongo daemon is running. The mongo daemon is a background process therefore you cannot see it by simply running 'ps'. So we use aux after ps which 'a' says to show processes for all users, 'u' tells it to show the user/owner, and most importantly 'x' tells it to show all process not attached to the terminal. 
+
+The pipe directly after the 'ps aux' command basically tells the shell to send the result of 'ps aux' to the next command. Or simply put 'A | B' pipe result of A to B.
+
+The '-i' flag used in the grep command is unnecessary but I include it out of habit and just incase. This command can be useful to find any command running on a computer through the terminal by replacing the word in the single quotes. This is very helpful because there are normally lots of process running at once on most computers and it can be difficult to find a specific process.
+
+    ps aux | grep -i 'mongod'
