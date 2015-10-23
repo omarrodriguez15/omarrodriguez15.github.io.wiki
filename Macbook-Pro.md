@@ -1,4 +1,4 @@
-###Giving an Ip a nickname locally
+###Giving an ip a nickname locally
 
     sudo vim /etc/hosts
 
