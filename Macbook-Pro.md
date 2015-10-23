@@ -9,6 +9,11 @@ use to store .pem files and ssh config files
 
 ###ssh Config file
 
-    Host hostName
-    User username
-    IdentityFile ~/path/filName.pem
+    Host profileName
+      HostName hostName
+      User userName
+      IdentityFile ~/path/filName.pem
+    Host profileName2
+      HostName hostName2
+      User userName2
+      IdentityFile ~/path/filName2.pem
