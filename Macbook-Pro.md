@@ -17,3 +17,9 @@ use to store .pem files and ssh config files
       HostName hostName2
       User userName2
       IdentityFile ~/path/filName2.pem
+
+
+###Using USB drive through Terminal
+This should list the drives you have connected. Then change directory to the desired drive.
+    ls /Volumes/
+    cd /Volumes/DRIVENAME
