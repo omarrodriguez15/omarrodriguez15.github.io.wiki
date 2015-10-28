@@ -21,5 +21,6 @@ use to store .pem files and ssh config files
 
 ###Using USB drive through Terminal
 This should list the drives you have connected. Then change directory to the desired drive.
+
     ls /Volumes/
     cd /Volumes/DRIVENAME
