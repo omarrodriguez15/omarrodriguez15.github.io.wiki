@@ -39,19 +39,25 @@ Display the data in a collection(pretty() is tacked on to give a pretty JSON for
 
 
 
-#####Notes
+###Notes
 To get mongodb running run mongod. This will start the mongo daemon which is basically the background service for mongodb. To start the mongo CLI(Command Line Interface) run mongo command.
 
-Show Databases
+####Show Databases
     show dbs
-Switch to a specific database  
+####Switch to a specific database  
 
     use <databaseName>
-Show the collections in a database  
+####Show the collections in a database  
 
     show collections
-Show all documents in a collection  
+####Show all documents in a collection  
 
     db.collectionName.find()
     or
     db.collectionName.find().pretty()
+
+####IMPORT/EXPORT  
+Use [mongoexport or mongoimport](https://docs.mongodb.org/manual/reference/program/mongoimport/) from the command line not the mongo cli.
+
+    mongoimport --db users --collection contacts --file contacts.json
+    mongoexport --db test --collection traffic --out traffic.json
