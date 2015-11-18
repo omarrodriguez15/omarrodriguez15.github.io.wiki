@@ -73,6 +73,19 @@ I had some issues here initially with the password for the user not being accept
 
 Now edit the ' PasswordAuthentication yes ' to ' PasswordAuthentication no ' this is just to get ssh working. Eventually a encryption key file should be generated.
 
+
+####Very Useful  
+The screen utility. It creates a virtual shell where you can run processes that will not be sent terminating signals (signalhup) when ssh connection is terminated. Use ctrl+a,c to create a new screen and ctrl+a,n to switch to next screen.
+
+    //Creates a virtual screen 
+    screen
+    //List the virtual screens you have open
+    screen -list
+    //switches to the specified screen given from -list flag
+    screen -r <Name of screen>
+
+
+
 ###On Mac  
 This will start a simple webserver from any directory specify the port and your up and running. The command is case sensitive!
 
