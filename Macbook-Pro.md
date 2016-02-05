@@ -1,3 +1,11 @@
+###The dock in OSX
+The following changes a property value that is used to determine how fast to display the dock
+0 will make it display super fast!
+
+    defaults write com.apple.dock autohide-time-modifier -int 0
+    //refresh the dock
+    killall dock
+
 ###Giving an ip a nickname locally
 
     sudo vim /etc/hosts
