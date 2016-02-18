@@ -1,16 +1,8 @@
-
 ##Importing other peoples projects
 In Android Studio close any projects that may be open. Click the import project option. If any dialog's come up you should be safe to leave the default option and click next. After a varying time period you may see some errors appear at the bottom of your screen. The most common errors I have seen are that a certain api version is not installed. Usually you can just click on the link in the error message and it will open up a dialog where you can view available api versions and the ones you have installed. Make sure to check and apply the appropriate api version. Now you should be able to build the project and run it in an emulator.
 
-
-
 ###Gradle
 Gradle is a build system. It takes care of dependencies for a given project and runs scripts to make sure you can build and deploy your project.
-
-
-
-
-
 
 ##Setup 
 ####Make sure SDK is installed  
@@ -29,3 +21,11 @@ Value -> C:\Users\<username>\\.android\avd
 If getting error about intel HAX not installed or not configured properly, use sdk manager to download it. Now go to your SDK directory (C:\users\username\AppData\Local\Android\sdk, generally). In this directory Go to extras > intel > Hardware_Accelerated_Execution_Manager and run the file named "intelhaxm-android.exe".  
 
 Restart Android Studio.
+
+
+#Service Discovery
+JmDNS [example project](https://github.com/alwx/android-jmdns) for andriod.  
+Androids native way to use [Service Discovery](http://developer.android.com/training/connect-devices-wirelessly/nsd.html)
+
+##Resources
+[Android Developer Blog](http://android-developers.blogspot.com/)
