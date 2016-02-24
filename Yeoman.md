@@ -46,3 +46,12 @@ This will create a 'dist' directory this directory is ready to be put on your pr
 
 ######Angular Fullstack
 Angular fullstack is a current favorite it sets up a fullstack MEAN(MongoDB Express Angular Node) application. Along with the common MEAN stack it also include options for including Websockets and authentication of users. The authentication uses either user generated login or social media verification, Which is very cool! Also if Websockets is checked you get a simple demo on the home page that uses Websockets to synchronize across multiple client instances, also very cool! The authentication uses [JWT](http://jwt.io/) to securely send cookie or user info to the server. Also all .gitignore files are set up to prevent source control from checking in config files and other directories and files that shouldn't be checked in.
+
+
+
+###Adding packages for postgres
+
+install pg and pg-hstore
+
+    npm install -save pg
+    npm install -save pg-hstore
