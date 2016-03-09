@@ -1,3 +1,7 @@
+##Intro
+##Important notes
+When following android tutorials on the developer website make sure to keep in mind there code is not easily copied and pasted into your editor and expected to run bug free. Many of the code snippets are missing try catch blocks, import statements, and other minor details that they cut out to make the code more readable. A perfect example is making network calls in their documentation the code does not show or inform the reader that network calls must be done in a separate thread. In order to make network calls you have to create a class that extends the async task class and make the request in a separate thread from the main UI thread. 
+
 ##Importing other peoples projects
 In Android Studio close any projects that may be open. Click the import project option. If any dialog's come up you should be safe to leave the default option and click next. After a varying time period you may see some errors appear at the bottom of your screen. The most common errors I have seen are that a certain api version is not installed. Usually you can just click on the link in the error message and it will open up a dialog where you can view available api versions and the ones you have installed. Make sure to check and apply the appropriate api version. Now you should be able to build the project and run it in an emulator.
 
