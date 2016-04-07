@@ -3,5 +3,6 @@
 #Set-up
 
 
-updating npm  
-sudo npm install npm@latest -g
+###Updating npm  
+
+    sudo npm install npm@latest -g
