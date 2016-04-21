@@ -24,3 +24,39 @@ just execute the script on startup.
     $pd.ErrorForegroundColor = "white"
     $pd.WarningBackgroundColor = "yellow"
     $pd.WarningForegroundColor = "black"
+
+
+### List of Powershell windows enviornment variables
+
+    Get-ChildItem -Path Env:* | Sort-Object Name
+    Name (Key)           Value 
+    --------                  --------------------------------------- 
+    ALLUSERSPROFILE C:\ProgramData 
+    APPDATA C:\Users\Guy\AppData\Roaming 
+    CommonProgramFiles C:\Program Files\Common Files 
+    COMPUTERNAME WIN7 
+    ComSpec C:\Windows\system32\cmd.exe 
+    FP_NO_HOST_CHECK NO 
+    HOMEDRIVE C: 
+    HOMEPATH \Users\Guy 
+    LOCALAPPDATA C:\Users\Guy\AppData\Local 
+    LOGONSERVER \\WIN7 
+    NUMBER_OF_PROCESSORS 4 
+    OS Windows_NT 
+    Path C:\Program Files\Common Files\  more...
+    PATHEXT .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS; more ... 
+    PROCESSOR_ARCHITECTURE AMD64 
+    PROCESSOR_IDENTIFIER Intel64 Family 6 Model 37 Stepping 5 
+    PROCESSOR_LEVEL 6 
+    ProgramData C:\ProgramData 
+    PSModulePath C:\Users\Documents\WindowsPowerShell\Modules; more...
+    PUBLIC C:\Users\Public 
+    SESSIONNAME Console 
+    SystemDrive C: 
+    SystemRoot C:\Windows 
+    TEMP C:\Users\Guy\AppData\Local\Temp 
+    TMP C:\Users\Guy\AppData\Local\Temp 
+    USERDOMAIN Win7 
+    USERNAME Guy 
+    USERPROFILE C:\Users\Guy 
+    windir C:\Windows
