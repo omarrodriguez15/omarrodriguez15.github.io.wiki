@@ -1,14 +1,33 @@
 ##PowerShell Introduction  
 [Resource web page](http://ss64.com/)
 
-###Commandlets
-Generating File Check Sum 
+###Usage Examples
+**ADSI accelerator**  
+[ADSI (Active Directory Service Interface) is a method for interacting with both Active Directory and local computer users and groups.](http://www.tomsitpro.com/articles/powershell-active-directory,2-786.html)
+You create \[ADSI\] objects to work with active directory or other directory services, such as LDAP(Lightweight Directory Access Protocol)
+
+Simple [Example](http://www.hurryupandwait.io/blog/in-search-of-a-light-weight-windows-vagrant-box) of Changing the username and password for Administrator account and setting the password to never expire.
+
+    $admin=[adsi]"WinNT://./Administrator,user"
+    $admin.psbase.rename("vagrant")
+    $admin.SetPassword("vagrant")
+    $admin.UserFlags.value = $admin.UserFlags.value -bor 0x10000
+    $admin.CommitChanges()
+
+**Generating File Check Sum**
 
     Get-FileHash filename.txt -Algorithm SHA256
 
+**List of Powershell windows enviornment variables**
 
-###Create a profile Example
-Store in a powershell script and place the script wherever your shell normally starts then
+    Get-ChildItem -Path Env:* | Sort-Object Name
+
+**Reboot and Resume**  
+If you ever need to reboot in the middle of a script and resume from where you left all check out [this tutorial.](http://www.codeproject.com/Articles/223002/Reboot-and-Resume-PowerShell-Script)
+
+###Tips
+**Create a profile**  
+This is useful if you are always changing directory to somwhere else other than the original powershell working directory. Store in a powershell script and place the script wherever your shell normally starts (usually in the %windir%\system32\) then
 just execute the script on startup.
 
     $vagrantPath = "C:\HashiCorp\Vagrant\bin"
@@ -24,39 +43,3 @@ just execute the script on startup.
     $pd.ErrorForegroundColor = "white"
     $pd.WarningBackgroundColor = "yellow"
     $pd.WarningForegroundColor = "black"
-
-
-### List of Powershell windows enviornment variables
-
-    Get-ChildItem -Path Env:* | Sort-Object Name
-    Name (Key)           Value 
-    --------                  --------------------------------------- 
-    ALLUSERSPROFILE C:\ProgramData 
-    APPDATA C:\Users\Guy\AppData\Roaming 
-    CommonProgramFiles C:\Program Files\Common Files 
-    COMPUTERNAME WIN7 
-    ComSpec C:\Windows\system32\cmd.exe 
-    FP_NO_HOST_CHECK NO 
-    HOMEDRIVE C: 
-    HOMEPATH \Users\Guy 
-    LOCALAPPDATA C:\Users\Guy\AppData\Local 
-    LOGONSERVER \\WIN7 
-    NUMBER_OF_PROCESSORS 4 
-    OS Windows_NT 
-    Path C:\Program Files\Common Files\  more...
-    PATHEXT .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS; more ... 
-    PROCESSOR_ARCHITECTURE AMD64 
-    PROCESSOR_IDENTIFIER Intel64 Family 6 Model 37 Stepping 5 
-    PROCESSOR_LEVEL 6 
-    ProgramData C:\ProgramData 
-    PSModulePath C:\Users\Documents\WindowsPowerShell\Modules; more...
-    PUBLIC C:\Users\Public 
-    SESSIONNAME Console 
-    SystemDrive C: 
-    SystemRoot C:\Windows 
-    TEMP C:\Users\Guy\AppData\Local\Temp 
-    TMP C:\Users\Guy\AppData\Local\Temp 
-    USERDOMAIN Win7 
-    USERNAME Guy 
-    USERPROFILE C:\Users\Guy 
-    windir C:\Windows
