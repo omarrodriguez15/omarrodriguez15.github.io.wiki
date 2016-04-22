@@ -2,6 +2,11 @@
 [Resource web page](http://ss64.com/)
 
 ###Usage Examples
+**Search for string**  
+This is a piping example. The 'ls' list the contents of the folder then the '|' pipes the output of ls to the 'sls' command which is an alias for Select-String. The string after the command is what the command trys to match in the folders/files/contents in the files.
+
+    ls | sls "thisName"
+
 **ADSI accelerator**  
 [ADSI (Active Directory Service Interface) is a method for interacting with both Active Directory and local computer users and groups.](http://www.tomsitpro.com/articles/powershell-active-directory,2-786.html)
 You create \[ADSI\] objects to work with active directory or other directory services, such as LDAP(Lightweight Directory Access Protocol)
