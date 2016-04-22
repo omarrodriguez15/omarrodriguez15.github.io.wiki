@@ -22,6 +22,16 @@ Simple [Example](http://www.hurryupandwait.io/blog/in-search-of-a-light-weight-w
 
     Get-ChildItem -Path Env:* | Sort-Object Name
 
+**Writing to console**  
+
+    Write-Host "Hello World!"
+
+**Pause in a script**  
+
+    $x = $host.UI.RawUI.ReadKey("NoEcho,IncludeKeyDown")
+    or  
+    Wait-For-Keypress "Hey press a key"
+
 **Reboot and Resume**  
 If you ever need to reboot in the middle of a script and resume from where you left all check out [this tutorial.](http://www.codeproject.com/Articles/223002/Reboot-and-Resume-PowerShell-Script)
 
