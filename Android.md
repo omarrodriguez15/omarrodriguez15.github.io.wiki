@@ -1,5 +1,13 @@
-##Intro
-##Important notes
+##Overview
+
+###Http Request with Volley  
+First you need to add the Volley library to your project. Easiest way to do this is by adding the following line to your gradle build.gradle script in the dependencies section add:
+
+    compile 'com.android.volley:volley:1.0.0'
+
+
+
+###Important notes
 When following android tutorials on the developer website make sure to keep in mind there code is not easily copied and pasted into your editor and expected to run bug free. Many of the code snippets are missing try catch blocks, import statements, and other minor details that they cut out to make the code more readable. A perfect example is making network calls in their documentation the code does not show or inform the reader that network calls must be done in a separate thread. In order to make network calls you have to create a class that extends the async task class and make the request in a separate thread from the main UI thread. 
 
 ##Importing other peoples projects
