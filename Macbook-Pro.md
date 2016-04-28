@@ -1,3 +1,11 @@
+###Library directory  
+
+Each user has it’s own Library folder “/Users/shortname/Library” where application data and settings are stored, e.g. from Mail, iCal, Address book, Safari, all your preferences, …
+
+“/Library” is the global Library folder where applications store stuff that is common to all users of the Mac e.g. dependencies, scripts,
+
+“/System/Library” is pretty much the core of Mac OS X and should not be touched by the user. In there you find pretty much everything that makes Mac OS X tik like the “Finder.app” and whatnot.
+
 ###The dock in OSX
 The following changes a property value that is used to determine how fast to display the dock
 0 will make it display super fast!
