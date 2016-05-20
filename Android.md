@@ -35,9 +35,19 @@ If getting error about intel HAX not installed or not configured properly, use s
 Restart Android Studio.
 
 
-#Service Discovery
+#Service Discovery  
 JmDNS [example project](https://github.com/alwx/android-jmdns) for andriod.  
 Androids native way to use [Service Discovery](http://developer.android.com/training/connect-devices-wirelessly/nsd.html)
 
 ##Resources
 [Android Developer Blog](http://android-developers.blogspot.com/)
+
+
+#[Wifi P2P](https://developer.android.com/guide/topics/connectivity/wifip2p.html)  
+(This section is in progress)
+Connect directly to other android devices running android 4.0 and higher using WiFi(no internet needed)  
+
+First thing to do is create a [Broadcast Receiver](https://developer.android.com/reference/android/content/BroadcastReceiver.html) class that inherits from Broadcast Receiver. This receiver will allow us to react to intents that we are interested in.  
+
+Make sure to add all the required permissions to the manifest and tell android the minimum sdk allowed is 14. In the main activity we want to create an intent filter with all the actions we want android to send to our broadcast receiver. In the activity we want to register the intent filter along with our listener(Custom Broadcast receiver) OnResume() and we want to remember to unregister it OnPause().  
+
