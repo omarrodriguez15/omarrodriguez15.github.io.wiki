@@ -1,3 +1,7 @@
+
+<script>alert("I am an alert box!");</script>
+
+
 #Intro  
 I will try to document learning Web development on this page and will eventually break up into smaller modules if/when this page becomes too large.
 #Node.js  
