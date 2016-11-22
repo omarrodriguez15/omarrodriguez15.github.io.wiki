@@ -1,19 +1,19 @@
-###Introduction 
+## Introduction 
 
 
-###Plan of Attack  
+## Plan of Attack  
 Plan to utilize powershell scripts to monitor directories, services, and process. One other tool to monitor network activity such as a network sniffer or something like ProcMon which is a process monitor.  
 
-###Ransomware Weaknesses
+## Ransomware Weaknesses
 most ransomware packets behave the same. They install in that same directories. They execute through the same paths. They set the same registry keys. They also have a similar naming convention.
 
-###Ransomware strengths
+## Ransomware strengths
 Many of these malware packets have evolved to combat people reverse engineering them and finding there weaknesses. This is because many of these malware creators don't have other jobs or out side sources of income. These attacks bring in large amounts of income so the more robust their malware is the more uptime and cash flow the attacks will have.
 
-###Honey Pot  
+## Honey Pot  
 The honey pot approach is what you would think it is. You find something that you know the malware is searching for and you intentionally leave it vulnerable to watch and monitor it. This a very useful and common tactic used in both computing and in other fields such as law enforcement.
 
-###Tools
+## Tools
 * PowerShell  
 * VmWare  
 * ProcMon(process Monitor)
@@ -24,12 +24,12 @@ and options>verify all image signatures
 Check for unverified
 * Underlie utility  
 
-###Misc
+## Misc
 Look for suspicious urls  
 search strings for Packers such as UPX0 UPX1( most common packers) or  
 unsigned or verified signatures  
 
-####The following techniques can be used to detect if a sample is running inside a VM.
+#### The following techniques can be used to detect if a sample is running inside a VM.
 
 Timing Based.
 Artifacts based.
@@ -47,7 +47,7 @@ Now the time difference in a real host machine would be usually less than 100, b
 (http://www.antiy.net/p/anti-virtual-machine-and-anti-sandbox-in-malware/)
 (https://blog.malwarebytes.org/tag/anti-vm/)
 
-###Links
-https://zeltser.com/reverse-engineering-malware-methodology/  
+## Links
+[Malware methodology](https://zeltser.com/reverse-engineering-malware-methodology/)  
  
-https://www.honeynet.org/project
+[Honeypot](https://www.honeynet.org/project)
